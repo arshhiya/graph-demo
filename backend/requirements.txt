@@ -1,0 +1,5 @@
+fastapi==0.115.8
+neo4j-viz==0.4.0
+neo4j==5.24.0
+python-dotenv==1.0.1
+uvicorn==0.30.6
